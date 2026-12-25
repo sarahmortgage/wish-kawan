@@ -1,0 +1,5 @@
+# Never publish real contacts or backups
+*.vcf
+*.csv
+*.ics
+wish-kawan-*.json
